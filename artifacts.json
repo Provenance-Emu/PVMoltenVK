@@ -1,0 +1,32 @@
+{
+  "MoltenVK": {
+    "url": "https://github.com/Provenance-Emu/PVMoltenVK/releases/download/1.4.2/MoltenVK.xcframework.zip",
+    "sha256": "6c0e325b7b1160b2a0a49357471f65969454ac20e87141ace19703671d12c1a7",
+    "path": "MoltenVK/dynamic/MoltenVK.xcframework"
+  },
+  "MoltenVK-Static": {
+    "url": "https://github.com/Provenance-Emu/PVMoltenVK/releases/download/1.4.2/MoltenVK-Static.xcframework.zip",
+    "sha256": "05ebfbdc27245df3bbf272d5461a22a4fcf5989b04e1a1fe63eb1fcc937439ca",
+    "path": "MoltenVK/static/MoltenVK.xcframework"
+  },
+  "MoltenVK-1.2.8": {
+    "url": "https://github.com/Provenance-Emu/PVMoltenVK/releases/download/1.4.2/MoltenVK-1.2.8.xcframework.zip",
+    "sha256": "be324f356e4cd2bf9e31a36cabb6dd9e358e2717a1e63edadae65704e5f9424c",
+    "path": "MoltenVK/dynamic/MoltenVK-1.2.8.xcframework"
+  },
+  "MoltenVK-Catalyst": {
+    "url": "https://github.com/Provenance-Emu/PVMoltenVK/releases/download/1.4.2/MoltenVK-Catalyst.xcframework.zip",
+    "sha256": "e5d29f96fcc9fd58a90654686c6e2ddd80a89350c1475caa83812dca42ff8512",
+    "path": "MoltenVK/dynamic/dylib/macOS/MoltenVK-Catalyst.xcframework"
+  },
+  "glslang": {
+    "url": "https://github.com/Provenance-Emu/PVMoltenVK/releases/download/1.4.2/glslang.xcframework.zip",
+    "sha256": "cff76b0ec8cae7d76038a5708853597f73508e3bafe90d3fb061df6c909ba1f2",
+    "path": "glslang.xcframework"
+  },
+  "MoltenVKShaderConverter": {
+    "url": "https://github.com/Provenance-Emu/PVMoltenVK/releases/download/1.4.2/MoltenVKShaderConverter.xcframework.zip",
+    "sha256": "b345d02ab9508787c19769d851974e86417c28c363fc551d2e0efe6ee5da7be3",
+    "path": "MoltenVKShaderConverter/MoltenVKShaderConverter.xcframework"
+  }
+}
